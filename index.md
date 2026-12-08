@@ -4,7 +4,7 @@
 
 [VEX VR](vex-vr.md) this is used to command your robot to folllow code.
 
-[Robo Rally](Robo Rally.md)
+[Robo Rally](Robo-Rally.md) This is a reflection for the race of the robot.
 
 ## About Me
 Click here to learn more → [About Me](about.md)
