@@ -4,6 +4,8 @@
 
 [VEX VR](vex-vr.md) this is used to command your robot to folllow code.
 
+[Robo Rally]
+
 ## About Me
 Click here to learn more → [About Me](about.md)
 
